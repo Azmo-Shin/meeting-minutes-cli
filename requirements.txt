@@ -1,0 +1,11 @@
+whisperx
+mlx-whisper
+torch==2.5.1
+torchaudio==2.5.1
+speechbrain==1.0.3
+requests
+imageio-ffmpeg
+beautifulsoup4
+fastapi
+uvicorn[standard]
+python-multipart
