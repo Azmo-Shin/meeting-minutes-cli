@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/header.svg" alt="meeting-minutes-cli" width="100%"></p>
 
+> 개인 도구로 쓰던 코드를 사내 용어·회의 자료 없이 다시 정리해 2026-11에 새로 올린 공개본입니다. 그래서 커밋 기록이 짧습니다. 단위 테스트 187개(`tests/`, 파일 9개)가 오디오 파일 없이 통과합니다(`python -m pytest tests`).
+
 # meeting-minutes
 
 회의/강의 음성 파일을 대화형으로 물어보면서 텍스트로 변환하고, 로컬 LLM(Ollama)으로
