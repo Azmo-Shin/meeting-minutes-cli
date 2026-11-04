@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/header.svg" alt="meeting-minutes-cli" width="100%"></p>
+
 # meeting-minutes
 
 회의/강의 음성 파일을 대화형으로 물어보면서 텍스트로 변환하고, 로컬 LLM(Ollama)으로
